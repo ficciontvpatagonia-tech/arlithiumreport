@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T20:58:55Z",
+ "actualizado": "2026-12-04T10:38:23Z",
  "fuente": "Yahoo Finance",
  "instrumentos": [
   {
@@ -14,8 +14,8 @@
    "symbol": "LIT",
    "corto": "LIT ETF",
    "descripcion": "Global X Lithium & Battery Tech · NYSE",
-   "precio": "$57.41",
-   "variacion": 1.56,
+   "precio": "$57.42",
+   "variacion": 1.57,
    "cierres": [
     53.69,
     52.86,
@@ -23,15 +23,15 @@
     56.16,
     56.81,
     56.53,
-    57.41
+    57.42
    ]
   },
   {
    "symbol": "ALB",
    "corto": "ALB",
    "descripcion": "Albemarle · NYSE",
-   "precio": "$85.64",
-   "variacion": 2.31,
+   "precio": "$85.76",
+   "variacion": 2.45,
    "cierres": [
     80.63,
     81.5,
@@ -39,15 +39,15 @@
     82.45,
     83.15,
     83.71,
-    85.64
+    85.76
    ]
   },
   {
    "symbol": "SQM",
    "corto": "SQM",
    "descripcion": "SQM · NYSE",
-   "precio": "$48.21",
-   "variacion": -0.08,
+   "precio": "$48.14",
+   "variacion": -0.23,
    "cierres": [
     46.88,
     47.84,
@@ -55,7 +55,7 @@
     47.89,
     48.08,
     48.25,
-    48.21
+    48.14
    ]
   },
   {
@@ -63,7 +63,7 @@
    "corto": "LAR",
    "descripcion": "Lithium Argentina · NYSE",
    "precio": "$3.94",
-   "variacion": 4.64,
+   "variacion": 4.51,
    "cierres": [
     3.27,
     3.33,
@@ -71,47 +71,47 @@
     3.41,
     3.57,
     3.77,
-    3.945
+    3.94
    ]
   },
   {
    "symbol": "PLS.AX",
    "corto": "PLS",
    "descripcion": "Pilbara Minerals · ASX",
-   "precio": "A$2.85",
-   "variacion": 0.0,
+   "precio": "A$2.70",
+   "variacion": -5.26,
    "cierres": [
-    2.56,
     2.6,
     2.64,
     2.58,
     2.66,
     2.75,
     2.85,
-    2.85
+    2.7
    ]
   },
   {
    "symbol": "002460.SZ",
    "corto": "GANFENG",
    "descripcion": "Ganfeng Lithium · SZSE",
-   "precio": "¥35.00",
-   "variacion": 1.77,
+   "precio": "¥33.00",
+   "variacion": -5.71,
    "cierres": [
-    31.28,
     31.45,
     33.59,
     34.69,
     34.39,
-    34.6
+    34.6,
+    35.0,
+    33.0
    ]
   },
   {
    "symbol": "RIO",
    "corto": "RIO",
    "descripcion": "Rio Tinto (Arcadium) · NYSE",
-   "precio": "$80.18",
-   "variacion": 1.99,
+   "precio": "$80.15",
+   "variacion": 1.95,
    "cierres": [
     73.19,
     74.58,
@@ -119,7 +119,7 @@
     77.29,
     77.78,
     78.62,
-    80.1843
+    80.15
    ]
   }
  ]
