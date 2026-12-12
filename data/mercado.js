@@ -1,5 +1,5 @@
 window.MERCADO = {
- "actualizado": "2026-12-11T10:53:54Z",
+ "actualizado": "2026-12-12T11:01:16Z",
  "fuente": "Yahoo Finance",
  "instrumentos": [
   {
@@ -14,64 +14,64 @@ window.MERCADO = {
    "symbol": "LIT",
    "corto": "LIT ETF",
    "descripcion": "Global X Lithium & Battery Tech · NYSE",
-   "precio": "$53.98",
-   "variacion": -2.28,
+   "precio": "$54.34",
+   "variacion": 0.67,
    "cierres": [
-    56.53,
     57.42,
     55.74,
     54.4,
     54.86,
     55.24,
-    53.98
+    53.98,
+    54.34
    ]
   },
   {
    "symbol": "ALB",
    "corto": "ALB",
    "descripcion": "Albemarle · NYSE",
-   "precio": "$78.16",
-   "variacion": -4.5,
+   "precio": "$78.61",
+   "variacion": 0.58,
    "cierres": [
-    83.71,
     85.76,
     84.76,
     84.42,
     79.71,
     81.84,
-    78.16
+    78.16,
+    78.61
    ]
   },
   {
    "symbol": "SQM",
    "corto": "SQM",
    "descripcion": "SQM · NYSE",
-   "precio": "$47.58",
-   "variacion": -2.16,
+   "precio": "$47.15",
+   "variacion": -0.9,
    "cierres": [
-    48.25,
     48.14,
     48.75,
     48.18,
     46.84,
     48.63,
-    47.58
+    47.58,
+    47.15
    ]
   },
   {
    "symbol": "LAR",
    "corto": "LAR",
    "descripcion": "Lithium Argentina · NYSE",
-   "precio": "$3.41",
-   "variacion": -3.4,
+   "precio": "$3.35",
+   "variacion": -1.76,
    "cierres": [
-    3.77,
     3.94,
     3.6,
     3.54,
     3.48,
     3.53,
-    3.41
+    3.41,
+    3.35
    ]
   },
   {
@@ -79,7 +79,7 @@ window.MERCADO = {
    "corto": "PLS",
    "descripcion": "Pilbara Minerals · ASX",
    "precio": "A$2.40",
-   "variacion": -4.38,
+   "variacion": -0.0,
    "cierres": [
     2.85,
     2.7,
@@ -87,6 +87,7 @@ window.MERCADO = {
     2.51,
     2.47,
     2.51,
+    2.4,
     2.4
    ]
   },
@@ -110,16 +111,16 @@ window.MERCADO = {
    "symbol": "RIO",
    "corto": "RIO",
    "descripcion": "Rio Tinto (Arcadium) · NYSE",
-   "precio": "$78.31",
-   "variacion": -3.8,
+   "precio": "$79.06",
+   "variacion": 0.96,
    "cierres": [
-    78.62,
     80.15,
     80.27,
     79.92,
     80.05,
     81.4,
-    78.31
+    78.31,
+    79.06
    ]
   }
  ]
