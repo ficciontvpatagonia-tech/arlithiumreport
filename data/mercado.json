@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T01:53:42Z",
+ "actualizado": "2027-01-02T01:58:02Z",
  "fuente": "Yahoo Finance",
  "instrumentos": [
   {
@@ -7,14 +7,15 @@
    "corto": "LIT ETF",
    "descripcion": "Global X Lithium & Battery Tech · NYSE",
    "precio": "$55.54",
-   "variacion": 1.37,
+   "variacion": 1.29,
    "cierres": [
     55.57,
     55.74,
     55.42,
     55.19,
     54.79,
-    54.83
+    54.83,
+    55.54
    ]
   },
   {
@@ -22,14 +23,15 @@
    "corto": "ALB",
    "descripcion": "Albemarle · NYSE",
    "precio": "$81.12",
-   "variacion": -0.6,
+   "variacion": 1.96,
    "cierres": [
     82.91,
     82.54,
     82.71,
     82.61,
     81.61,
-    79.56
+    79.56,
+    81.12
    ]
   },
   {
@@ -37,14 +39,15 @@
    "corto": "SQM",
    "descripcion": "SQM · NYSE",
    "precio": "$47.51",
-   "variacion": -0.31,
+   "variacion": 1.5,
    "cierres": [
     48.96,
     49.34,
     48.9,
     48.43,
     47.66,
-    46.81
+    46.81,
+    47.51
    ]
   },
   {
@@ -52,14 +55,15 @@
    "corto": "LAR",
    "descripcion": "Lithium Argentina · NYSE",
    "precio": "$3.55",
-   "variacion": 0.85,
+   "variacion": 3.8,
    "cierres": [
     3.77,
     3.79,
     3.73,
     3.67,
     3.52,
-    3.42
+    3.42,
+    3.55
    ]
   },
   {
@@ -100,14 +104,15 @@
    "corto": "RIO",
    "descripcion": "Rio Tinto (Arcadium) · NYSE",
    "precio": "$77.71",
-   "variacion": 0.23,
+   "variacion": 1.78,
    "cierres": [
     77.56,
     78.27,
     78.29,
     77.99,
     77.53,
-    76.35
+    76.35,
+    77.71
    ]
   }
  ]
